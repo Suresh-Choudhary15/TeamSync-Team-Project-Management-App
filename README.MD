@@ -72,7 +72,7 @@ The app is designed for real-world team collaboration and scalable multi-user en
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/TeamSync.git
+git clone git remote add origin https://github.com/Suresh-Choudhary15/TeamSync-Team-Project-Management-App.git
 cd TeamSync
 ```
 
